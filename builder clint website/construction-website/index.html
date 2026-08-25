@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AETHER & STONE | Premium Architecture & Construction</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Page Loader / Intro Transition -->
+    <div id="page-loader" class="page-loader">
+        <div class="loader-content">
+            <span class="loader-brand">AETHER & STONE</span>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="custom-cursor-follower" id="cursor-follower"></div>
+
+    <!-- Sticky Header / Navbar -->
+    <header id="site-header" class="site-header">
+        <div class="nav-container">
+            <a href="#" class="logo">AETHER & STONE<span>.</span></a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#contact" class="nav-link mobile-only">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary">Start Your Project</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-wrapper">
+            <img src="assets/construction-site.png" alt="High-end construction site with tower crane" class="hero-bg-image" />
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="eyebrow fade-in-up">BUILDING WHAT'S NEXT</span>
+                <h1 class="hero-title">
+                    <span class="title-line"><span>WE BUILD</span></span>
+                    <span class="title-line"><span>SPACES THAT</span></span>
+                    <span class="title-line text-accent"><span>LAST.</span></span>
+                </h1>
+                <p class="hero-description fade-in-up">
+                    From vision to foundation, we create exceptional architectural spaces engineered for tomorrow's horizons.
+                </p>
+                <div class="hero-buttons fade-in-up">
+                    <a href="#projects" class="btn btn-primary">Explore Our Projects</a>
+                    <a href="#contact" class="btn btn-outline">Start a Project</a>
+                </div>
+            </div>
+
+            <div class="hero-stats fade-in-up">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="15">0</span><span class="stat-symbol">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="120">0</span><span class="stat-symbol">+</span>
+                    <span class="stat-label">Projects Completed</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="98">0</span><span class="stat-symbol">%</span>
+                    <span class="stat-label">Client Satisfaction</span>
+                </div>
+            </div>
+        </div>
+
+        
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-left">
+                    <div class="image-container">
+                        <img src="assets/about.jpg" alt="Architectural structural design" loading="lazy">
+                        <div class="architectural-grid-overlay"></div>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="badge-num">15+</span>
+                        <span class="badge-text">Years of Excellence in Construction</span>
+                    </div>
+                </div>
+
+                <div class="about-content reveal-right">
+                    <span class="eyebrow">WHO WE ARE</span>
+                    <h2 class="section-title">BUILT ON PRECISION.<br>DEFINED BY QUALITY.</h2>
+                    <p class="lead-text">
+                        Aether & Stone is an elite construction and architectural development firm committed to structural integrity, timeless aesthetics, and uncompromising craftsmanship.
+                    </p>
+                    <p class="body-text">
+                        We collaborate closely with visionary architects, developers, and private clients to bring complex architectural masterworks into physical reality. Every metric, joint, and foundation layer is managed with absolute precision.
+                    </p>
+                    <div class="about-metrics">
+                        <div class="metric">
+                            <h4>$450M+</h4>
+                            <p>Portfolio Value</p>
+                        </div>
+                        <div class="metric">
+                            <h4>100%</h4>
+                            <p>On-Time Delivery</p>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-text">Learn More About Us &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section section-padding bg-alt">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="eyebrow">OUR CAPABILITIES</span>
+                <h2 class="section-title">ENGINEERED FOR EXCELLENCE</h2>
+                <p class="section-subtitle">Comprehensive construction and development services tailored for high-end residential and commercial assets.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card reveal-up">
+                    <span class="service-number">01</span>
+                    <div class="service-content">
+                        <h3>Residential Construction</h3>
+                        <p>Custom luxury estates, high-rise architectural apartments, and modern structural residences built to premier global standards.</p>
+                        <a href="#contact" class="service-link">Inquire Service &rarr;</a>
+                    </div>
+                    <div class="service-accent-line"></div>
+                </div>
+
+                <div class="service-card reveal-up" style="animation-delay: 0.1s;">
+                    <span class="service-number">02</span>
+                    <div class="service-content">
+                        <h3>Commercial Construction</h3>
+                        <p>Advanced corporate headquarters, tech-enabled enterprise hubs, and sustainable multi-use commercial complexes.</p>
+                        <a href="#contact" class="service-link">Inquire Service &rarr;</a>
+                    </div>
+                    <div class="service-accent-line"></div>
+                </div>
+
+                <div class="service-card reveal-up" style="animation-delay: 0.2s;">
+                    <span class="service-number">03</span>
+                    <div class="service-content">
+                        <h3>Renovation & Remodeling</h3>
+                        <p>Historic architectural restorations, interior space optimization, and structural upgrades for premier legacy structures.</p>
+                        <a href="#contact" class="service-link">Inquire Service &rarr;</a>
+                    </div>
+                    <div class="service-accent-line"></div>
+                </div>
+
+                <div class="service-card reveal-up" style="animation-delay: 0.3s;">
+                    <span class="service-number">04</span>
+                    <div class="service-content">
+                        <h3>Architectural Development</h3>
+                        <p>Full lifecycle project management, technical engineering consulting, zoning feasibility, and turnkey design-build execution.</p>
+                        <a href="#contact" class="service-link">Inquire Service &rarr;</a>
+                    </div>
+                    <div class="service-accent-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+        <div class="container">
+            <div class="section-header flex-header">
+                <div>
+                    <span class="eyebrow">PORTFOLIO</span>
+                    <h2 class="section-title">SELECTED PROJECTS</h2>
+                </div>
+                <a href="#contact" class="btn btn-outline">View All Works</a>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card reveal-up">
+                    <div class="project-image-wrapper">
+                        <img src="assets/project-1.jpg" alt="The Horizon Residence" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>Residential</span>
+                            <span>2025</span>
+                        </div>
+                        <h3>The Horizon Residence</h3>
+                        <p class="project-location">Malibu, California</p>
+                        <a href="#contact" class="project-action-btn">
+                            <span>View Project</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up" style="animation-delay: 0.15s;">
+                    <div class="project-image-wrapper">
+                        <img src="assets/project-2.jpg" alt="Vertex Business Center" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>Commercial</span>
+                            <span>2024</span>
+                        </div>
+                        <h3>Vertex Business Center</h3>
+                        <p class="project-location">Austin, Texas</p>
+                        <a href="#contact" class="project-action-btn">
+                            <span>View Project</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up" style="animation-delay: 0.3s;">
+                    <div class="project-image-wrapper">
+                        <img src="assets/project-3.jpg" alt="Oakline Estate" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>Mixed-Use</span>
+                            <span>2026</span>
+                        </div>
+                        <h3>Oakline Estate</h3>
+                        <p class="project-location">Aspen, Colorado</p>
+                        <a href="#contact" class="project-action-btn">
+                            <span>View Project</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Construction Video Section -->
+    <section class="video-section section-padding bg-alt">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge-pill">10 SEC TIME-LAPSE</span>
+                <h2 class="section-title">FROM GROUND TO GREATNESS.</h2>
+                <p class="section-subtitle">Watch a vision become a structure — engineered, built, and finished with absolute precision.</p>
+            </div>
+
+            <div class="video-container-wrapper reveal-up">
+                <video class="cinematic-video" autoplay muted loop playsinline poster="assets/construction-site.png">
+                    <source src="assets/construction-timelapse.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="video-overlay-gradient"></div>
+                <div class="video-controls-hint">
+                    <span>Autonomous Construction Build Cycle</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section id="process" class="process-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="eyebrow">METHODOLOGY</span>
+                <h2 class="section-title">THE ARCHITECTURAL PATHWAY</h2>
+                <p class="section-subtitle">A transparent, rigorous milestone roadmap designed to eliminate friction and execute flawlessly.</p>
+            </div>
+
+            <div class="process-timeline">
+                <div class="timeline-line"></div>
+                
+                <div class="process-step reveal-up">
+                    <div class="step-number">01</div>
+                    <div class="step-card">
+                        <h3>DISCOVER</h3>
+                        <p>Site surveying, conceptual feasibility, structural zoning laws, and budget blueprint mapping.</p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal-up" style="animation-delay: 0.15s;">
+                    <div class="step-number">02</div>
+                    <div class="step-card">
+                        <h3>DESIGN</h3>
+                        <p>Detailed blueprint creation, spatial layout optimization, material selection, and structural simulations.</p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal-up" style="animation-delay: 0.3s;">
+                    <div class="step-number">03</div>
+                    <div class="step-card">
+                        <h3>BUILD</h3>
+                        <p>Site excavation, foundation casting, steel-frame skeletal deployment, and structural envelope completion.</p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal-up" style="animation-delay: 0.45s;">
+                    <div class="step-number">04</div>
+                    <div class="step-card">
+                        <h3>DELIVER</h3>
+                        <p>Rigorous multi-point quality inspection, interior detailing, final safety clearance, and client handover.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us-section section-padding bg-dark">
+        <div class="container">
+            <div class="section-header text-center light-text">
+                <span class="eyebrow accent-color">WHY BUILD WITH US</span>
+                <h2 class="section-title">THE AETHER STANDARD</h2>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card reveal-up">
+                    <span class="why-num">01</span>
+                    <h3>Precision</h3>
+                    <p>Sub-millimeter accuracy in engineering and execution, ensuring zero structural compromise.</p>
+                </div>
+                <div class="why-card reveal-up" style="animation-delay: 0.1s;">
+                    <span class="why-num">02</span>
+                    <h3>Quality</h3>
+                    <p>Sourcing elite global materials that withstand extreme environmental conditions over generations.</p>
+                </div>
+                <div class="why-card reveal-up" style="animation-delay: 0.2s;">
+                    <span class="why-num">03</span>
+                    <h3>Transparency</h3>
+                    <p>Real-time milestone tracking, open budgeting, and complete client visibility across all phases.</p>
+                </div>
+                <div class="why-card reveal-up" style="animation-delay: 0.3s;">
+                    <span class="why-num">04</span>
+                    <h3>Reliability</h3>
+                    <p>Dedicated project teams and verified on-time contract guarantees for every assignment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="eyebrow">TESTIMONIALS</span>
+                <h2 class="section-title">CLIENT PERSPECTIVES</h2>
+            </div>
+
+            <div class="testimonial-slider-wrapper">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-card">
+                        <p class="quote">"Aether & Stone turned our complex architectural drawings into an absolute masterpiece. Their adherence to schedule and quality precision is truly unmatched in the industry."</p>
+                        <div class="client-info">
+                            <div class="client-avatar"><span>JH</span></div>
+                            <div>
+                                <h4>Jonathan Harcourt</h4>
+                                <p>Managing Director, Vanguard Holdings</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <p class="quote">"Building a high-end luxury property requires a builder who listens and executes with elite craftsmanship. Aether & Stone exceeded every single expectation we had."</p>
+                        <div class="client-info">
+                            <div class="client-avatar"><span>ES</span></div>
+                            <div>
+                                <h4>Elena Sterling</h4>
+                                <p>Private Residential Client</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <p class="quote">"From foundation layout to the final structural glazing, their engineering team demonstrated phenomenal transparency, speed, and uncompromising standards."</p>
+                        <div class="client-info">
+                            <div class="client-avatar"><span>MC</span></div>
+                            <div>
+                                <h4>Marcus Vance</h4>
+                                <p>Real Estate Developer, Vertex Group</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-controls">
+                    <button id="prev-btn" aria-label="Previous Testimonial">&larr;</button>
+                    <button id="next-btn" aria-label="Next Testimonial">&rarr;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="cta-section section-padding">
+        <div class="container cta-container">
+            <div class="cta-content reveal-up">
+                <span class="eyebrow">START A DIALOGUE</span>
+                <h2 class="cta-title">READY TO BUILD<br>WHAT'S NEXT?</h2>
+                <p class="cta-subtitle">Let's turn your architectural vision into an enduring space built for tomorrow.</p>
+                
+                <form class="cta-form" id="contact-form" onsubmit="event.preventDefault(); alert('Thank you. Your project inquiry has been received. Our team will contact you shortly.');">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Start Your Project &rarr;</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">AETHER & STONE<span>.</span></a>
+                    <p>Elite architectural construction and structural engineering for high-end residential and commercial assets worldwide.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#process">Process</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Residential Construction</a></li>
+                        <li><a href="#services">Commercial Development</a></li>
+                        <li><a href="#services">Renovation & Remodeling</a></li>
+                        <li><a href="#services">Architectural Consulting</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Headquarters</h4>
+                    <p>742 Evergreen Terrace, Suite 400<br>San Francisco, CA 94107</p>
+                    <p class="footer-email">inquiries@aetherstone.com</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="final-statement">BUILT WITH PURPOSE.</div>
+                <p>&copy; 2026 Aether & Stone Construction Inc. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
